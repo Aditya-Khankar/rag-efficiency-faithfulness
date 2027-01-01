@@ -1,0 +1,13 @@
+metric,value,unit
+official_train_questions_seen,90447,questions
+corpus_source_questions,3000,questions
+eval_questions,300,questions
+tuning_questions,100,questions
+unique_passages,28600,passages
+embedding_rows,28600,vectors
+embedding_dimensions,384,dimensions
+embedding_model,sentence-transformers/all-MiniLM-L6-v2,model_id
+embedding_device,cpu,device
+embeddings_normalized,True,boolean
+eval_tuning_ids_disjoint,True,boolean
+all_eval_support_titles_in_corpus,True,boolean

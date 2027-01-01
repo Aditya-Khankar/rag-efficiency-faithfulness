@@ -1,0 +1,2 @@
+- Evaluated RAG answer quality on 300 HotpotQA questions across four FAISS index families; FLAT achieved token F1 0.470 and exact match 0.387.
+- Evaluated complexity-based routing on 300 held-out questions; the fitted rule selected IVF: 300 (threshold 0) with faithfulness 0.547 and index-query retrieval p95 0.241 ms, a null result that did not improve over fixed IVF.

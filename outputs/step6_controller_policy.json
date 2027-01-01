@@ -1,0 +1,35 @@
+{
+  "criterion": "question_complexity",
+  "features": [
+    "token_count",
+    "entity_span_count",
+    "bridge_or_comparison",
+    "comparison_cue"
+  ],
+  "complexity_score": "long_question + multiple_entities + bridge_or_comparison + comparison_cue",
+  "route_rule": "score >= threshold -> high_complexity_family, else low_complexity_family",
+  "threshold": 0,
+  "low_complexity_family": "flat",
+  "high_complexity_family": "ivf",
+  "tuning_questions": 100,
+  "fixed_faithfulness": {
+    "flat": 0.44,
+    "ivf": 0.49,
+    "hnsw": 0.44,
+    "pq": 0.51
+  },
+  "reference_best_fixed_faithfulness": 0.51,
+  "faithfulness_tolerance": 0.02,
+  "tuning_faithfulness": 0.49,
+  "tuning_mean_retrieval_p95_latency_ms": 0.24130497477017343,
+  "latency_by_family_p95_ms": {
+    "flat": 3.1142449646722525,
+    "ivf": 0.24130497477017343,
+    "hnsw": 0.6500400544609874,
+    "pq": 0.5524050095118582
+  },
+  "generation_model_id": "gemini-3.1-flash-lite",
+  "nli_model_id": "cross-encoder/nli-deberta-v3-base",
+  "nli_model_revision": "main",
+  "nli_entailment_threshold": 0.5
+}
